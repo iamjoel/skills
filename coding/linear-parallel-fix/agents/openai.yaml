@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linear 并行修复"
+  short_description: "按依赖拆分 Linear 工单，独立会话与工作树并行修复，逐单验收和跟踪发布"
+  default_prompt: "使用 $linear-parallel-fix 梳理这批 Linear 工单，先给出五线并行修复方案和流程图，列出需要后端协助的事项。"

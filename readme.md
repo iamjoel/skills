@@ -13,6 +13,7 @@
 | [`frontend-pr-feature-review`](./coding/frontend-pr-feature-review/SKILL.md)   | 审查前端 Feature：描述用户能力，判断功能目标是否完整实现，并识别新增风险。                                                             |
 | [`frontend-pr-refactor-review`](./coding/frontend-pr-refactor-review/SKILL.md) | 审查前端 Refactor：判断重构目标、迁移完整性和行为等价性，并识别新增风险。                                                              |
 | [`frontend-pr-chore-review`](./coding/frontend-pr-chore-review/SKILL.md)       | 审查前端 Chore：判断工程维护是否完整、产品行为是否保持，并识别新增风险。                                                               |
+| [`linear-parallel-fix`](./coding/linear-parallel-fix/SKILL.md) | 按依赖拆分 Linear 工单，用独立会话和 worktree 并行修复，逐单提交、复审、截图验收并跟踪部署。 |
 | [`submit-git-changes`](./coding/submit-git-changes/SKILL.md)                   | 检查当前 Git 改动，生成英文 commit message 候选，并在确认后完成提交与推送；支持生成 PR 描述、关联 Linear issue，以及安全处理远端冲突。 |
 
 ## 内容创作
